@@ -1715,7 +1715,20 @@
   "Aphelenchoides ritzemabosi": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Foliar_nematode_pathogen.jpg/330px-Foliar_nematode_pathogen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Nymphoides geminata": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Nymphoides_geminata_PB190695.jpg/330px-Nymphoides_geminata_PB190695.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Cyclorana cryptotis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Litoria_cryptotis_map-fr.svg/330px-Litoria_cryptotis_map-fr.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "Aphelinus mali": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aphelinus_mali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "Aphelinus mali": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aphelinus_mali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "Cyclorana longipes": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ranoidea_longipes.jpg/330px-Ranoidea_longipes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Nymphoides indica": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/WhiteFlower.jpg/330px-WhiteFlower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Cyclorana maini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Cyclorana_maini_-_Lachlan_Copeland_-_349601146.jpeg/330px-Cyclorana_maini_-_Lachlan_Copeland_-_349601146.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Aphidius ervi": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Aphidius_Ervi_-_Aphid_parasitoid.jpg/330px-Aphidius_Ervi_-_Aphid_parasitoid.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Nymphoides peltata": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/NymphoidesPeltata-flower2-hr.jpg/330px-NymphoidesPeltata-flower2-hr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Nypa fruticans": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Nipa_palms.jpg/330px-Nipa_palms.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Cygnus olor": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CygneVaires.jpg/330px-CygneVaires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Daphoenositta chrysoptera": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Varied_Sitella_%28Daphoenositta_chrysoptera%29_%2821596218051%29.jpg/330px-Varied_Sitella_%28Daphoenositta_chrysoptera%29_%2821596218051%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Odontosoria chinensis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sphenomeris_chinensis_%284831912785%29.jpg/330px-Sphenomeris_chinensis_%284831912785%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Daption capense": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Daption_capense_capense%2C_at_sea_off_Cape_of_Good_Hope%2C_South_Africa_08.jpg/330px-Daption_capense_capense%2C_at_sea_off_Cape_of_Good_Hope%2C_South_Africa_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Oenocarpus bataua": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Oenocarpus_bataua.jpg/330px-Oenocarpus_bataua.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Dasyornis broadbenti": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rufous_Bristlebird_%28Dasyornis_broadbenti%29_%288079652394%29.jpg/330px-Rufous_Bristlebird_%28Dasyornis_broadbenti%29_%288079652394%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Apis mellifera": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/330px-Apis_mellifera_Western_honey_bee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "not_found": {
   "Pseudechis butleri": "2026-11-09",
