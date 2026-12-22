@@ -44,7 +44,7 @@
   "Underwoodisaurus milii": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Underwoodisaurus_milii.jpg/500px-Underwoodisaurus_milii.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Nephrurus levis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/N._levis_caught_at_Calperum_09.jpg/500px-N._levis_caught_at_Calperum_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Gehyra variegata": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Gehyra_variegata%2C_Sturt_National_Park_NSW_Australia%2C_June_2012.jpg/500px-Gehyra_variegata%2C_Sturt_National_Park_NSW_Australia%2C_June_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "Pogona minor": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/BennyTrapp_Pogona_minor.jpg/500px-BennyTrapp_Pogona_minor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Pogona minor": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/BennyTrapp_Pogona_minor.jpg/330px-BennyTrapp_Pogona_minor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Tiliqua occipitalis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tiliqua_occipitalis.jpg/500px-Tiliqua_occipitalis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Oedura fimbria": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Western_marbled_velvet_gecko.jpg/500px-Western_marbled_velvet_gecko.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Ctenophorus reticulatus": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Western_Netted_Dragon%2C_Uluru.jpg/500px-Western_Netted_Dragon%2C_Uluru.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -2259,7 +2259,17 @@
   "Aloa marginata": "https://upload.wikimedia.org/wikipedia/commons/8/87/Aloa_marginata_%28ento-csiro-au%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "Pletholax gracilis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pletholax_gracilis_-_dhfischer_-_152628042.jpeg/330px-Pletholax_gracilis_-_dhfischer_-_152628042.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Victoria amazonica": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Victoria_amazonica_edit_1.jpg/330px-Victoria_amazonica_edit_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "Pluvialis dominica": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/American_Golden_Plover_%287458262530%29.jpg/330px-American_Golden_Plover_%287458262530%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "Pluvialis dominica": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/American_Golden_Plover_%287458262530%29.jpg/330px-American_Golden_Plover_%287458262530%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Pluvialis fulva": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Pluvialis_fulva_-Bering_Land_Bridge_National_Preserve%2C_Alaska%2C_USA-8.jpg/330px-Pluvialis_fulva_-Bering_Land_Bridge_National_Preserve%2C_Alaska%2C_USA-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Amblyopone australis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Amblyopone_australis_casent0172214_profile_1.jpg/330px-Amblyopone_australis_casent0172214_profile_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Pluvialis squatarola": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png/330px-Breeding_plumage_Black-bellied_plover_%28Pluvialis_squatarola%29_Great_Bay_Wildlife_Management_Area%2C_New_Jersey%2C_USA.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Podiceps cristatus": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Podiceps_cristatus_2_-_Lake_Dulverton.jpg/330px-Podiceps_cristatus_2_-_Lake_Dulverton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Poecilodryas superciliosa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Whitebrowedrobin-qld-2025.jpg/330px-Whitebrowedrobin-qld-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Vriesea carinata": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Vriesea_carinata_BotGardBln07122011A.jpg/330px-Vriesea_carinata_BotGardBln07122011A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Vriesea splendens": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bromelia1.jpg/330px-Bromelia1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Washingtonia filifera": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Washingtonia_filifera.jpg/330px-Washingtonia_filifera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Poliocephalus poliocephalus": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hoary-headed_Grebe_0A2A6268.jpg/330px-Hoary-headed_Grebe_0A2A6268.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Anoplognathus aureus": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Christmas_Beetle.jpg/330px-Christmas_Beetle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "not_found": {
   "Pseudechis butleri": "2026-12-10",
