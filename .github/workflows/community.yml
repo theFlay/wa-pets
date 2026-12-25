@@ -25,7 +25,7 @@ jobs:
     outputs:
       pushed: ${{ steps.commit.outputs.pushed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The issue text is untrusted, so it's only read by the script from the
       # event file, never pasted into a shell command.
       - name: Apply the suggestion

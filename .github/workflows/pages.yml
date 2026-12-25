@@ -20,7 +20,7 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     # One deployment at a time; a newer one waiting replaces an older one,
     # which is fine because each builds the latest main.
     concurrency:
@@ -28,9 +28,9 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.try1.outputs.page_url || steps.try2.outputs.page_url || steps.try3.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - name: Build
@@ -43,9 +43,36 @@ jobs:
           cp -r data/site _site/data/
           touch _site/.nojekyll
           du -sh _site
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      # GitHub sometimes can't find the artifact uploaded a second earlier ("No
+      # artifacts named github-pages were found"), or fails the deployment
+      # itself. Both pass on a later try, so publish again after a pause. Only
+      # this step repeats: uploading the artifact twice in one run would fail.
+      - name: Publish
+        id: try1
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+        with:
+          timeout: 300000   # 5 minutes, in milliseconds
+      - name: Wait before the second try
+        if: steps.try1.outcome == 'failure'
+        run: sleep 20
+      - name: Publish (second try)
+        id: try2
+        if: steps.try1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+        with:
+          timeout: 300000
+      - name: Wait before the last try
+        if: steps.try2.outcome == 'failure'
+        run: sleep 90
+      - name: Publish (last try)
+        id: try3
+        if: steps.try2.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          timeout: 300000
