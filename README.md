@@ -23,7 +23,7 @@ Statuses are worked out automatically from those lists, which are re-downloaded 
 
 Photos: Wikipedia / Wikimedia Commons contributors under Creative Commons licences. Each card links to its photo's credit page.
 
-The hobby guides grow by themselves: every 30 minutes a script picks a few species that some state lets you keep, reads their Wikipedia summary and adds a card marked **🤖 Unchecked**, with the summary credited to Wikipedia (CC BY-SA 4.0). Only photos hosted on Wikimedia Commons are used. Cards become **✔ Verified** once someone confirms them through a suggestion.
+The hobby guides grow by themselves: a scheduled script picks species that some state lets you keep, reads their Wikipedia summary and adds a card marked **🤖 Unchecked**, with the summary credited to Wikipedia (CC BY-SA 4.0). A species with no usable article gets a basic card marked **Few details yet**, which is filled in later if an article turns up. Only photos hosted on Wikimedia Commons are used. Cards become **✔ Verified** once someone confirms them through a suggestion.
 
 ## Contributing
 

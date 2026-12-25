@@ -1,7 +1,12 @@
-# Every 30 minutes: grow the hobby guides by a few species (tools/grow_guide.py),
-# cache a few missing photos into img/ (tools/fetch_photos.py), commit, and
-# redeploy the site. Commits nothing when there's nothing new. About 45
-# requests to Wikipedia per run, one at a time, so roughly 2,000 a day.
+# Every 30 minutes: grow the hobby guides (tools/grow_guide.py), cache missing
+# photos into img/ (tools/fetch_photos.py), commit, and redeploy the site.
+# Commits nothing when there's nothing new.
+#
+# GitHub skips most scheduled runs (it starts about 4 a day, not 48), so each
+# run adds a lot. That's about 225 requests to Wikimedia, one at a time and
+# 1.5 s apart, so under 40 a minute. The limit for a script with a proper
+# User-Agent and no login is 200 a minute (checked December 2026):
+# https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits
 name: Grow guides and cache photos
 
 on:
@@ -22,15 +27,15 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     outputs:
       pushed: ${{ steps.push.outputs.pushed }}
     steps:
-      - uses: actions/checkout@v4
-      - name: Look up 20 new species for the hobby guides
-        run: python3 tools/grow_guide.py --max 20 --delay 1.5
-      - name: Download up to 25 missing photos
-        run: python3 tools/fetch_photos.py --max 25 --delay 1.5
+      - uses: actions/checkout@v7
+      - name: Add 100 new species to the hobby guides
+        run: python3 tools/grow_guide.py --max 100 --delay 1.5
+      - name: Download up to 120 missing photos
+        run: python3 tools/fetch_photos.py --max 120 --delay 1.5
       - name: Check the site still builds
         run: python3 src/build.py
       - name: Commit if anything changed
